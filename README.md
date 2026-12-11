@@ -1,6 +1,6 @@
 # ChromaLens
 
-ChromaLens is a browser-only live color palette extractor. Camera frames and uploaded images are processed locally; there is no backend or external color library.
+ChromaLens is a browser-only live color palette extractor for discovering colors from cameras and images. Camera frames and uploaded images are processed locally; there is no backend or external color library.
 
 ## Features
 
